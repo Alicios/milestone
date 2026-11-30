@@ -298,8 +298,8 @@ export function DashboardWorkspace() {
           <IconButton component={RouterLink} to="/dashboard/tutorials" aria-label="Open help and tutorials" title="Help & tutorials" sx={{ color: 'white', minWidth: 44, minHeight: 44, flexShrink: 0 }}><HelpOutlineIcon /></IconButton>
           <Stack component="nav" aria-label="Provider pages" direction="row" spacing={{ xs: .35, sm: 1 }} justifyContent="center" sx={{ flex: { xs: 1, md: 'initial' }, minWidth: 0, position: { md: 'absolute' }, left: { md: '50%' }, transform: { md: 'translateX(-50%)' }, zIndex: 1 }}>
             {navItems.map((item) => <Button key={item.to} component={RouterLink} to={item.to} aria-label={item.label} aria-current={item.active ? 'page' : undefined} startIcon={item.icon} sx={{ ...buttonSx, flex: { xs: 1, md: 'initial' }, bgcolor: item.active ? '#eb681d' : aqua, color: item.active ? 'white' : 'black' }}>
-              <Box component="span" sx={{ display: { xs: 'none', sm: 'inline' } }}>{item.label}</Box>
-              <Box component="span" sx={{ display: { xs: 'inline', sm: 'none' } }}>{item.label === 'Appointments' ? 'Appts' : item.label}</Box>
+              <Box component="span" sx={{ display: { xs: 'none', md: 'inline' } }}>{item.label}</Box>
+              <Box component="span" sx={{ display: { xs: 'inline', md: 'none' } }}>{item.label === 'Appointments' ? 'Appts' : item.label}</Box>
             </Button>)}
           </Stack>
           <Stack className="dashboard-account-nav" direction="row" spacing={{ xs: .5, sm: 2 }} alignItems="center" sx={{ ml: { md: 'auto' }, flexShrink: 0 }}>

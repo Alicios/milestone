@@ -403,10 +403,22 @@ html {
 }
 
 @media (min-width: 600px) and (max-width: 899.95px) {
+  .dashboard-header .MuiToolbar-root > nav.MuiStack-root {
+    column-gap: 4px;
+  }
+
   .dashboard-header .MuiToolbar-root > nav.MuiStack-root .MuiButton-root {
     flex: 0 1 auto;
-    padding: 6px 8px !important;
-    font-size: .75rem !important;
+    padding: 6px 4px !important;
+    font-size: .65rem !important;
+  }
+
+  .dashboard-header .MuiToolbar-root > nav.MuiStack-root .MuiButton-startIcon {
+    margin-right: 2px !important;
+  }
+
+  .dashboard-header .MuiToolbar-root > nav.MuiStack-root .MuiButton-startIcon .MuiSvgIcon-root {
+    font-size: 17px;
   }
 }
 
@@ -446,7 +458,7 @@ html {
 
   .dashboard-header .MuiToolbar-root > nav.MuiStack-root {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     width: 100%;
     gap: 4px !important;
   }
@@ -488,6 +500,12 @@ html {
 
   .dashboard-shell .messages-page {
     height: calc(100dvh - var(--provider-dock-space)) !important;
+  }
+}
+
+@media (max-width: 359.95px) {
+  .dashboard-header .MuiToolbar-root > nav.MuiStack-root .MuiButton-root > span:not(.MuiButton-startIcon) {
+    display: none;
   }
 }
 
